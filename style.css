@@ -1,0 +1,317 @@
+@import url("https://webgl2fundamentals.org/webgl/resources/webgl-tutorials.css");
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+/* Layout em 3 colunas: menu (esq.) | cena (centro) | selecao de modelos (dir.) */
+#app {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.painel {
+  flex: 0 0 240px;
+  width: 240px;
+  height: 100%;
+  overflow-y: auto;
+  background: #1e1e22;
+  color: #ddd;
+  padding: 10px;
+  font-family: sans-serif;
+}
+
+.painel h2 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 600;
+  border-bottom: 1px solid #3a3a44;
+  padding-bottom: 6px;
+}
+
+.painel .placeholder {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Botoes de salvar/carregar a cena. */
+#sceneIO {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+#sceneIO button {
+  flex: 1 1 0;
+  background: #2a2a30;
+  color: #ddd;
+  border: 1px solid #3a3a44;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#sceneIO button:hover {
+  background: #3a3a44;
+}
+
+/* Centro: ocupa o espaco restante; o canvas preenche a coluna. */
+#cena {
+  flex: 1 1 auto;
+  position: relative;
+  min-width: 0;
+}
+
+#cena canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Controles de camera (movidos da sobreposicao do canvas para o painel
+   esquerdo). Reaproveitam o widget de slider do webglLessonsUI, mas
+   reestilizados para caber na coluna estreita e combinar com o painel escuro. */
+#cameraControls {
+  margin-bottom: 14px;
+}
+
+#cameraControls .gman-widget-outer {
+  float: none;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 6px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+#cameraControls .gman-widget-label {
+  min-width: 0;
+  text-align: left;
+  font-size: 12px;
+  color: #aaa;
+}
+
+#cameraControls .gman-widget-value {
+  float: none;
+  order: 0;
+  min-width: 0;
+  text-align: right;
+  font-size: 12px;
+  color: #ddd;
+}
+
+#cameraControls .gman-widget-slider {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  margin: 4px 0 0;
+  opacity: 1;
+}
+
+/* Itens do menu de modelos: cada um e uma miniatura 3D com o nome embaixo. */
+#modelList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Paginacao do menu de modelos: barra fixa no topo + a lista da pagina atual. */
+.model-pagination {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #1e1e22;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-bottom: 8px;
+}
+
+.model-pagination button {
+  background: #2a2a30;
+  color: #ddd;
+  border: 1px solid #3a3a44;
+  border-radius: 4px;
+  padding: 2px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.model-pagination button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.model-page-label {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.model-list-page {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.model-item {
+  cursor: pointer;
+  background: #2a2a30;
+  border-radius: 6px;
+  padding: 6px;
+  text-align: center;
+}
+
+.model-item:hover { background: #3a3a44; }
+
+.model-preview {
+  width: 100%;
+  height: 110px;
+  display: block;
+  border-radius: 4px;
+  background: #111;
+}
+
+.model-name {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #ccc;
+  word-break: break-word;
+}
+
+/* Painel de edicao: o seletor da instancia selecionada. */
+.editor-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.editor-label {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.editor-select {
+  flex: 1 1 auto;
+  min-width: 0;
+  background: #2a2a30;
+  color: #ddd;
+  border: 1px solid #3a3a44;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 12px;
+}
+
+.editor-select:disabled {
+  color: #777;
+}
+
+/* Grupos Posicao / Rotacao / Escala, cada um com 3 campos X/Y/Z. */
+.editor-group {
+  margin-bottom: 10px;
+}
+
+.editor-group-title {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 4px;
+}
+
+.editor-xyz {
+  display: flex;
+  gap: 6px;
+}
+
+.editor-axis {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11px;
+  color: #888;
+}
+
+.editor-axis input {
+  width: 100%;
+  min-width: 0;
+  background: #2a2a30;
+  color: #ddd;
+  border: 1px solid #3a3a44;
+  border-radius: 4px;
+  padding: 3px 4px;
+  font-size: 12px;
+}
+
+.editor-axis input:disabled {
+  color: #666;
+  background: #232327;
+}
+
+/* Checkbox "Escala uniforme" (painel de edicao). */
+.editor-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #aaa;
+  margin: -4px 0 12px;
+  cursor: pointer;
+}
+
+.editor-check input {
+  cursor: pointer;
+}
+
+/* Campo "Velocidade" da animacao (rotulo + numero). */
+.editor-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 8px;
+}
+
+.editor-field .editor-num {
+  width: 84px;
+  background: #2a2a30;
+  color: #ddd;
+  border: 1px solid #3a3a44;
+  border-radius: 4px;
+  padding: 3px 4px;
+  font-size: 12px;
+}
+
+.editor-field .editor-num:disabled {
+  color: #666;
+  background: #232327;
+}
+
+/* Botao de apagar o objeto selecionado (painel de edicao). */
+.editor-delete {
+  width: 100%;
+  margin-bottom: 12px;
+  background: #5a2530;
+  color: #f3c0c8;
+  border: 1px solid #7a3540;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.editor-delete:hover:not(:disabled) {
+  background: #7a3540;
+}
+
+.editor-delete:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

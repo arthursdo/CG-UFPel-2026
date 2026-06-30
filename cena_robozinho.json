@@ -1,0 +1,671 @@
+{
+  "instancias": [
+    {
+      "id": 0,
+      "modelo": "Dummy_Base_Dummy_Body",
+      "translation": [
+        0.6,
+        0,
+        2.3
+      ],
+      "rotation": [
+        0,
+        1.2915436464758039,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          7,
+          0,
+          1
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 1,
+      "modelo": "Dummy_Base_Dummy_Body_Dummy_ArmLeft",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 2,
+      "modelo": "Dummy_Base_Dummy_Body_Dummy_ArmRight",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 3,
+      "modelo": "Dummy_Base_Dummy_Body_Dummy_Head",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 4,
+      "modelo": "Dummy_Base",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 5,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        0,
+        -0.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 6,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        4,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 7,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        -4,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 8,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        8,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 9,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        -4,
+        0,
+        -4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 10,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        0,
+        0,
+        -4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 11,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        4,
+        0,
+        -4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 12,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        8,
+        0,
+        -4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 13,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        -4,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 14,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        0,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 15,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        4,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 16,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        8,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 17,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        -4,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 18,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        0,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 19,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        4,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 20,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 21,
+      "modelo": "table_medium_Decorated",
+      "translation": [
+        -3.6,
+        0.5,
+        2.2
+      ],
+      "rotation": [
+        0,
+        1.5707963267948966,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    },
+    {
+      "id": 22,
+      "modelo": "target_stand_A_Decorated",
+      "translation": [
+        7.9,
+        0.5,
+        1.1
+      ],
+      "rotation": [
+        0,
+        -1.6929693744344996,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 5
+    }
+  ]
+}

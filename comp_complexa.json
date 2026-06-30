@@ -1,0 +1,1657 @@
+{
+  "instancias": [
+    {
+      "id": 0,
+      "modelo": "Floor_Prototype",
+      "translation": [
+        -6,
+        -0.5,
+        -6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 1,
+      "modelo": "Floor",
+      "translation": [
+        4,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 2,
+      "modelo": "Floor_Prototype",
+      "translation": [
+        8,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 3,
+      "modelo": "Floor",
+      "translation": [
+        12,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 4,
+      "modelo": "Floor",
+      "translation": [
+        0,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 5,
+      "modelo": "Floor_Prototype",
+      "translation": [
+        4,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 6,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        8,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 7,
+      "modelo": "Floor_Prototype",
+      "translation": [
+        12,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 8,
+      "modelo": "Floor_Prototype",
+      "translation": [
+        0,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 9,
+      "modelo": "Floor_Dirt",
+      "translation": [
+        4,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 10,
+      "modelo": "Floor_Prototype",
+      "translation": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 11,
+      "modelo": "Floor",
+      "translation": [
+        12,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 12,
+      "modelo": "Floor",
+      "translation": [
+        0,
+        0,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 13,
+      "modelo": "Floor_Prototype",
+      "translation": [
+        4,
+        0,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 14,
+      "modelo": "Floor",
+      "translation": [
+        8,
+        0,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 15,
+      "modelo": "Floor_Prototype",
+      "translation": [
+        12,
+        0,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 0
+    },
+    {
+      "id": 16,
+      "modelo": "Wall_Window_Closed",
+      "translation": [
+        -6,
+        0,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 17,
+      "modelo": "Wall",
+      "translation": [
+        -2,
+        0,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 18,
+      "modelo": "Wall_Doorway",
+      "translation": [
+        2,
+        0,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 19,
+      "modelo": "Wall_Window_Open",
+      "translation": [
+        6,
+        0,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 20,
+      "modelo": "Door_A",
+      "translation": [
+        1.4,
+        0,
+        -7.7
+      ],
+      "rotation": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 21,
+      "modelo": "Wall",
+      "translation": [
+        -8,
+        0,
+        -6
+      ],
+      "rotation": [
+        0,
+        1.5708,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 22,
+      "modelo": "Wall_Window_Open",
+      "translation": [
+        -8,
+        0,
+        -2
+      ],
+      "rotation": [
+        0,
+        1.5708,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 23,
+      "modelo": "Wall_Window_Closed",
+      "translation": [
+        -8,
+        0,
+        2
+      ],
+      "rotation": [
+        0,
+        1.5708,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 24,
+      "modelo": "Wall",
+      "translation": [
+        -8,
+        0,
+        6
+      ],
+      "rotation": [
+        0,
+        1.5708,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 25,
+      "modelo": "Pillar_B",
+      "translation": [
+        -8,
+        0,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 26,
+      "modelo": "Pillar_A",
+      "translation": [
+        -8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 27,
+      "modelo": "Pillar_A",
+      "translation": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 28,
+      "modelo": "Cube_Prototype_Large_A",
+      "translation": [
+        6,
+        0,
+        -6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 29,
+      "modelo": "Barrel_B",
+      "translation": [
+        6,
+        4.5,
+        -6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 30,
+      "modelo": "Pallet_Large",
+      "translation": [
+        5,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 31,
+      "modelo": "Box_C",
+      "translation": [
+        -0.4,
+        0.5,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 30
+    },
+    {
+      "id": 32,
+      "modelo": "Box_B",
+      "translation": [
+        0.6,
+        0.5,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 30
+    },
+    {
+      "id": 33,
+      "modelo": "Box_A",
+      "translation": [
+        -0.4,
+        0.9,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 30
+    },
+    {
+      "id": 34,
+      "modelo": "Box_A",
+      "translation": [
+        0.5,
+        0.5,
+        -0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 30
+    },
+    {
+      "id": 35,
+      "modelo": "Barrel_A",
+      "translation": [
+        -5.0,
+        0.5,
+        4.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 36,
+      "modelo": "Barrel_C",
+      "translation": [
+        -4.2,
+        0.5,
+        4.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 37,
+      "modelo": "Barrel_C",
+      "translation": [
+        -5.6,
+        0.5,
+        5.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": true,
+        "destino": [
+          -3.0,
+          0.5,
+          2.5
+        ],
+        "velocidade": 0.5
+      },
+      "pai": null
+    },
+    {
+      "id": 38,
+      "modelo": "table_medium",
+      "translation": [
+        -4,
+        0,
+        -3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 39,
+      "modelo": "Can_A",
+      "translation": [
+        -0.4,
+        0.8,
+        -0.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 38
+    },
+    {
+      "id": 40,
+      "modelo": "Can_B",
+      "translation": [
+        0.4,
+        0.8,
+        0.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 38
+    },
+    {
+      "id": 41,
+      "modelo": "Can_A",
+      "translation": [
+        0.1,
+        0.8,
+        -0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 38
+    },
+    {
+      "id": 42,
+      "modelo": "Coin_A",
+      "translation": [
+        -0.4,
+        1.05,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 38
+    },
+    {
+      "id": 43,
+      "modelo": "Coin_B",
+      "translation": [
+        0.0,
+        1.05,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 38
+    },
+    {
+      "id": 44,
+      "modelo": "Coin_C",
+      "translation": [
+        0.4,
+        1.05,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 38
+    },
+    {
+      "id": 45,
+      "modelo": "Coin_A",
+      "translation": [
+        1.8,
+        0.25,
+        2.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 46,
+      "modelo": "Coin_B",
+      "translation": [
+        2.3,
+        0.25,
+        2.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 47,
+      "modelo": "Can_B",
+      "translation": [
+        2.6,
+        0.0,
+        1.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 48,
+      "modelo": "target_stand_A",
+      "translation": [
+        6.5,
+        0,
+        1.5
+      ],
+      "rotation": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 49,
+      "modelo": "target_stand_B",
+      "translation": [
+        6.5,
+        0,
+        4.5
+      ],
+      "rotation": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 50,
+      "modelo": "target",
+      "translation": [
+        6.0,
+        0.5,
+        1.5
+      ],
+      "rotation": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 51,
+      "modelo": "target_small",
+      "translation": [
+        5.8,
+        0,
+        4.5
+      ],
+      "rotation": [
+        0,
+        -1.5708,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": null
+    },
+    {
+      "id": 52,
+      "modelo": "Dummy_Base_Dummy_Body",
+      "translation": [
+        -1,
+        0,
+        4
+      ],
+      "rotation": [
+        0,
+        3.1416,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": true,
+        "destino": [
+          -1,
+          0,
+          -3
+        ],
+        "velocidade": 1.0
+      },
+      "pai": null
+    },
+    {
+      "id": 53,
+      "modelo": "Dummy_Base",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 52
+    },
+    {
+      "id": 54,
+      "modelo": "Dummy_Base_Dummy_Body_Dummy_ArmLeft",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 52
+    },
+    {
+      "id": 55,
+      "modelo": "Dummy_Base_Dummy_Body_Dummy_ArmRight",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 52
+    },
+    {
+      "id": 56,
+      "modelo": "Dummy_Base_Dummy_Body_Dummy_Head",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "animacao": {
+        "ativa": false,
+        "destino": [
+          0,
+          0,
+          0
+        ],
+        "velocidade": 1
+      },
+      "pai": 52
+    }
+  ]
+}

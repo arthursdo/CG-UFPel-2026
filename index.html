@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGL 3D Scene</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Layout em 3 colunas: menu de edicao (esq.) | cena 3D (centro) | modelos (dir.) -->
+    <div id="app">
+
+      <!-- Esquerda: salvar/carregar + controle da cena (camera) + edicao do objeto -->
+      <div id="menuEsquerda" class="painel">
+        <h2>Cena</h2>
+        <!-- Salvar/carregar a cena em JSON (os botoes sao ligados la no main.js). -->
+        <div id="sceneIO">
+          <button id="btnSalvar" type="button">Salvar</button>
+          <button id="btnCarregar" type="button">Carregar</button>
+          <input id="inputCarregar" type="file" accept=".json" hidden>
+        </div>
+
+        <h2>Camera</h2>
+        <!-- Sliders de angulo da camera (horizontal + vertical); main.js os preenche. -->
+        <div id="cameraControls">
+          <div id="cameraAngle"></div>
+          <div id="cameraAngleVertical"></div>
+          <div id="cameraZoom"></div>
+        </div>
+
+        <h2>Edicao</h2>
+        <!-- O editorMenu.js preenche aqui dentro (seletor + campos de edicao). -->
+        <div id="editor"></div>
+      </div>
+
+      <!-- Centro: a cena 3D (WebGL) -->
+      <div id="cena">
+        <canvas id="canvas"></canvas>
+      </div>
+
+      <!-- Direita: selecao de modelos (preenchido por JS) -->
+      <div id="menuDireita" class="painel">
+        <h2>Modelos</h2>
+        <div id="modelList">
+          <p class="placeholder">Carregando...</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!--
+    for most samples webgl-utils only provides shader compiling/linking and
+    canvas resizing because why clutter the examples with code that's the same in every sample.
+    See https://webgl2fundamentals.org/webgl/lessons/webgl-boilerplate.html
+    and https://webgl2fundamentals.org/webgl/lessons/webgl-resizing-the-canvas.html
+    for webgl-utils, m3, m4, and webgl-lessons-ui.
+    -->
+    <script src="https://webgl2fundamentals.org/webgl/resources/webgl-utils.js"></script>
+    <script src="https://webgl2fundamentals.org/webgl/resources/webgl-lessons-ui.js"></script>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
